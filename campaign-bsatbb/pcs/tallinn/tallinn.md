@@ -214,3 +214,11 @@ DRUID SPELLS
 | ❎       | ~~Move Earth~~               | for Snow Wave                                                             |
 | ❎       | ~~Stone Tell:~~              | for Vigorous Circle                                                       |
 | ❎       | ~~Summon Nature’s Ally VI:~~ | for Conjure Ice Beast                                                     |
+
+7TH-LEVEL DRUID SPELLS [ /day]
+
+| Source  | Spell Name                   | Brief Description                                                         |
+| ------- | ---------------------------- | ------------------------------------------------------------------------- |
+| ❄️ Frost | Conjure Ice Beast VII:        | Conjures ice creature to fight for you.                          |
+| 2️⃣ PHB2 | As the Frost:        | Become a Cold Outsider temporarily.                          |
+| ❎       | ~~Creeping Doom~~               | for As the Frost                                                                |
