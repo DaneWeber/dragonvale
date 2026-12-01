@@ -222,3 +222,4 @@ DRUID SPELLS
 | ❄️ Frost | Conjure Ice Beast VII:        | Conjures ice creature to fight for you.                          |
 | 2️⃣ PHB2 | As the Frost:        | Become a Cold Outsider temporarily.                          |
 | ❎       | ~~Creeping Doom~~               | for As the Frost                                                                |
+| ❎       | ~~Summon Nature’s Ally VII:~~ | for Conjure Ice Beast                                                     |
