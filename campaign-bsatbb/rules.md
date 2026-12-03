@@ -15,3 +15,5 @@
    2. Clarifications on borderline/disputed cases:
       1. "Immunity to poison" includes things that do not use the word "poison" but that Dane believes have the same vector.
          1. _Stinking Cloud_ conjures a cloud of nauseating gas which can be resisted with a Fortitude save and is related to _Cloudkill_. Just like _Cloudkill_, those immune to poison are immune to _Stinking Cloud_.
+         2. Pathfinder 1e added the \[poison\] descriptor to spells and effects that are considered poisonous, making it clearer which effects are subject to poison immunity.
+         3. The Dretch, for example, is now explicitly immune to its own Stinking Cloud effect.
