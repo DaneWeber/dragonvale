@@ -756,6 +756,10 @@ TODO: Give Thiff/Thonot magic items/gear. Reduce the War Leader's magic items ba
 
 ### Vampire, Gibbering Mouther, "Oggunon Sathaar"
 
+TODO:
+- [ ] Apply vampire and undead template based on vampire spawn
+- [ ] Consider adding HD (and making large) if this will be defeated too fast
+
 ```yaml
 Size/Type:	Medium Aberration
 Hit Dice:	4d8+24 (42 hp)
@@ -781,7 +785,7 @@ Advancement:	5-12 HD (Large)
 Level Adjustment:	—
 ```
 
-Blood Drain (Ex): Living creatures hit by a mouther's bite attack receive two negative levels. The Fortitude save to remove the negative level <same as vampire spawn>. 
+Blood Drain (Ex): Living creatures hit by a mouther's bite attack receive two negative levels. The Fortitude save to remove the negative level <same as vampire spawn>. On a second successful grapple check after grabbing, that mouth attaches to the oponent. It automatically deals bite damage and drains blood, dealing 1d4 points of Constitution damage each round. A mouth can be ripped off (dealing 1 point of damage) with a successful Strength check (DC 18) or severed by a normal attack that deals at least 2 points of damage (AC 18). A severed mouth mcontiues to bite and drain blood for 1d4 rounds after such an attack. A creature whose Constitution or level is reduced to 0 is killed, but does not return as a spawn because Oggunon absorbs the victim's form.
 
 Domination (Su): <Will save at -4 because of additional eyes; Makes domninate attempt as Swift Action>
 
