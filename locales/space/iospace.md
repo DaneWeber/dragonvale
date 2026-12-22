@@ -32,3 +32,23 @@ Iostars
   - Watch what happens on Iothar and in Iospace.
   - May fall to Iothar.
 
+Heironeous
+Moradin
+Yondalla - Iothar
+Garl Glittergold - Glittercloud
+Ehlonna
+Pelor - Sun
+Corellon Larethian - Moon
+Kord
+Wee Jas
+Santh Cuthbert
+Boccob
+Fharlanghn
+Obad-Hai - River
+Olidammara
+Kurtulmak
+Hextor
+Nerull - Vana
+Vecna
+Erythnul - Goblin Star
+Gruumsh
